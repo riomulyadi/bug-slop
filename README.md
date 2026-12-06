@@ -226,6 +226,13 @@ bug-slop/
 
 ---
 
+## Companion Tools & Resources
+
+- **ReportCraft (Free 100% Client-Side Web App):** Sanitize Burp HTTP traffic, audit drafts in the browser, and generate 5-platform Markdown reports — [riomulyadi.github.io/reportcraft](https://riomulyadi.github.io/reportcraft/) ([GitHub](https://github.com/riomulyadi/reportcraft))
+- **Field Checklist (Free PDF + Notion) & Pro Report/Triage Kit:** 15 Web/API audit patterns, 5 Notion database report templates, and 10 triage negotiation scripts — [lynk.id/rioncool22](https://lynk.id/rioncool22)
+
+---
+
 ## Author
 
 Created by **Rio Mulyadi Pulungan** ([@riomulyadi](https://github.com/riomulyadi)) — Web & API Bug Bounty Hunter since 2019.

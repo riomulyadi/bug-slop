@@ -181,6 +181,13 @@ cat draf.md | python scripts/check_slop.py --stdin --platform google
 
 ---
 
+## Tool & Sumber Daya Pendamping
+
+- **ReportCraft (Web App Gratis 100% Client-Side):** Sensor otomatis HTTP Burp Suite, audit draf langsung di browser, dan generator laporan 5 platform — [riomulyadi.github.io/reportcraft](https://riomulyadi.github.io/reportcraft/) ([GitHub](https://github.com/riomulyadi/reportcraft))
+- **Web API Field Checklist (Gratis PDF + Notion) & Pro Report/Triage Survival Kit:** 15 pola audit Web/API, 5 template laporan Notion 1-klik, dan 10 skrip negosiasi triage — [lynk.id/rioncool22](https://lynk.id/rioncool22)
+
+---
+
 ## Penulis
 
 Dibuat oleh **Rio Mulyadi Pulungan** ([@riomulyadi](https://github.com/riomulyadi)) — Web & API Bug Bounty Hunter sejak 2019.
