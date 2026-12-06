@@ -228,8 +228,9 @@ bug-slop/
 
 ## Companion Tools & Resources
 
+- **APIScope (Free 100% Client-Side Web App):** Parse OpenAPI/Swagger, Postman & HAR locally to map BOLA/BFLA/Multi-Tenant priorities and interactive Role Matrices — [riomulyadi.github.io/apiscope](https://riomulyadi.github.io/apiscope/) ([GitHub](https://github.com/riomulyadi/apiscope))
 - **ReportCraft (Free 100% Client-Side Web App):** Sanitize Burp HTTP traffic, audit drafts in the browser, and generate 5-platform Markdown reports — [riomulyadi.github.io/reportcraft](https://riomulyadi.github.io/reportcraft/) ([GitHub](https://github.com/riomulyadi/reportcraft))
-- **Field Checklist (Free PDF + Notion) & Pro Report/Triage Kit:** 15 Web/API audit patterns, 5 Notion database report templates, and 10 triage negotiation scripts — [lynk.id/rioncool22](https://lynk.id/rioncool22)
+- **Field Checklist (Free), Pro Report/Triage Kit & Flagship Field Manual (Notion OS + PDF):** 12 sanitized Web/API case patterns, Role Matrix OS, 5 Notion report templates, and 10 triage scripts — [lynk.id/rioncool22](https://lynk.id/rioncool22)
 
 ---
 
